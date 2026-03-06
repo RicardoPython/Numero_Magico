@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Juego del Número Mágico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Número Mágico</h1>
+        <p class="subtitle">Adivina el número entre <strong>1 y 100</strong> en <strong>10 intentos</strong>.</p>
+
+        <!-- Área de juego -->
+        <div class="game-area">
+            <input type="number" id="guessInput" min="1" max="100" placeholder="1-100" autofocus>
+            <button id="guessButton">Adivinar</button>
+        </div>
+
+        <!-- Mensajes de retroalimentación -->
+        <div id="message" class="message"></div>
+
+        <!-- Intentos restantes -->
+        <div id="attemptsDisplay" class="attempts">Intentos restantes: 10</div>
+
+        <!-- Historial de intentos -->
+        <div class="history">
+            <h3> Intentos anteriores:</h3>
+            <ul id="previousGuesses"></ul>
+        </div>
+
+        <!-- Botón de reinicio (oculto inicialmente) -->
+        <button id="restartButton" class="restart-btn hidden"> Jugar de nuevo</button>
+    </div>
+
+    <script src="JS/script.js"></script>
+</body>
+</html>
